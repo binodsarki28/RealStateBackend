@@ -1,0 +1,10 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# Firebase service account credentials
+firebase-service-account.json
+
+# Python compiled files
+__pycache__/
+*.pyc
